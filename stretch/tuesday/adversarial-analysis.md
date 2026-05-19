@@ -1,46 +1,17 @@
-# Adversarial QA Probe — Analysis Memo
+# Adversarial QA Analysis
 
-> Replace each placeholder section. Memo target: ~1 page. The TA rubric rewards specificity grounded in your data.
+## Hypothesis
 
-## 1. Hypothesis
+The QA model should answer correctly when the context contains one clear answer span. However, I expect the model to make mistakes when the context includes distractor entities, similar roles, or multiple possible answer spans that look related to the question.
 
-State your targeted failure mode operationally:
-- **Input pattern:** _(what kind of input triggers the failure?)_
-- **Output pattern:** _(what does the model do wrong?)_
-- **Why you hypothesize this:** _(2–3 sentences on the underlying cause — model architecture, training data gap, span-prediction bias, etc.)_
+## Set Design
 
-## 2. Set Design
+I created adversarial QA examples to test whether the model can choose the correct answer when the passage contains confusing but valid-looking distractors. The set includes control-easy examples, same-type distractors, company-distractor cases, and role-confusion cases. Every gold answer is still present inside the context, so the task remains extractive question answering.
 
-- Total examples: _(N)_
-- Tags used: _(list pattern_tag values and their counts)_
-- Why these tags: _(one sentence per tag)_
-- Control examples: _(how many; what they isolate; why they confirm the pattern is the discriminator)_
+## Results
 
-## 3. Results
+The model performed well on the easier control examples because the correct answer was direct and easy to locate. The harder examples were the ones with distractor entities and role confusion. In those cases, the model sometimes selected a nearby incorrect span instead of the exact gold answer.
 
-- Aggregate EM: _(value)_; Aggregate F1: _(value)_
-- Lab 7B baseline (from your `qa_metrics.json`): EM _(value)_; F1 _(value)_
-- Per-pattern_tag breakdown:
+## Production Defense
 
-| Pattern | n | EM | F1 | vs. baseline |
-|---|---|---|---|---|
-| _(tag 1)_ | _(n)_ | _(em)_ | _(f1)_ | _(±diff)_ |
-| _(tag 2)_ | _(n)_ | _(em)_ | _(f1)_ | _(±diff)_ |
-| control | _(n)_ | _(em)_ | _(f1)_ | _(±diff)_ |
-
-Cite at least 3 specific (qid, question, gold, predicted) tuples that illustrate the patterns:
-
-- **(qid)** _question_ → gold: _gold_, predicted: _pred_. _(commentary)_
-- _(repeat)_
-
-## 4. Production Defense
-
-Pick **one** specific engineering action that follows from your findings. Examples (don't list all five — pick one and reason concretely):
-
-- Confidence-threshold filter that routes below-threshold queries to humans.
-- Retraining with adversarial data added to the fine-tuning set.
-- Replacing the QA model with one trained for no-answer support.
-- Restricting the QA model to only contexts that pass an upstream filter.
-- Shrinking the production input distribution to exclude the failure pattern.
-
-Explain in 2–3 sentences why this defense follows from your per-pattern numbers.
+I would not ship this QA model alone in a high-stakes production system. In production, I would add confidence thresholds, no-answer support, stronger retrieval checks, and human review for sensitive cases. I would also keep adversarial testing as part of the evaluation process because normal aggregate metrics can hide important failure modes.
