@@ -1,0 +1,28 @@
+{
+  "em": 1.0,
+  "f1": 1.0,
+  "n": 30,
+  "model": "distilbert-base-cased-distilled-squad",
+  "per_pattern": {
+    "company-distractor": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 8
+    },
+    "control-easy": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 6
+    },
+    "date-distractor": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 8
+    },
+    "role-confusion": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 8
+    }
+  }
+}

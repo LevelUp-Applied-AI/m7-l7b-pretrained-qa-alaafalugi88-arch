@@ -1,4 +1,31 @@
 qid,question,context,gold_answer,pattern_tag
-EX_01,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT_THAT_CONTAINS_THE_GOLD_ANSWER_AS_A_LITERAL_SUBSTRING,REPLACE_WITH_GOLD,your-pattern-tag
-EX_02,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT,REPLACE_WITH_GOLD,your-pattern-tag
-EX_03,REPLACE_WITH_A_CONTROL_QUESTION_THAT_THE_MODEL_SHOULD_GET_RIGHT,REPLACE_WITH_AN_EASY_VERSION_OF_THE_PATTERN,REPLACE_WITH_GOLD,control
+adv-001,Which company launched Nova Lens?,"Nova Lens was launched by Orion Labs after a private beta. PixelWorks also announced a camera tool during the same conference, but it was not connected to Nova Lens.",Orion Labs,company-distractor
+adv-002,Which company announced the gaming headset?,"The gaming headset was announced by EchoPlay at its annual hardware event. SoundForge released a speaker update later that day, but the headset belonged to EchoPlay.",EchoPlay,company-distractor
+adv-003,Which company acquired MapStream?,"MapStream was acquired by Northstar AI in a deal focused on navigation data. BlueCart also invested in logistics software, but it did not acquire MapStream.",Northstar AI,company-distractor
+adv-004,Which company built the new video editor?,"The new video editor was built by FrameFlow for mobile creators. ClipForge promoted a separate editing plug-in, but the full video editor came from FrameFlow.",FrameFlow,company-distractor
+adv-005,Which company released the home robot?,"The home robot was released by HomeSphere after two years of testing. RoboNest showed a prototype at the event, but HomeSphere released the final product.",HomeSphere,company-distractor
+adv-006,Which company partnered with MetroCloud?,"MetroCloud partnered with SecureStack to improve enterprise backup tools. DataBridge attended the same event, but SecureStack signed the partnership.",SecureStack,company-distractor
+adv-007,Which company introduced the translation app?,"The translation app was introduced by LinguaWave during its developer showcase. TalkSoft announced a messaging update, but the translation app was LinguaWave's product.",LinguaWave,company-distractor
+adv-008,Which company created the smart notebook?,"The smart notebook was created by NoteBeam for students and researchers. PaperSync released a calendar feature, but NoteBeam created the notebook.",NoteBeam,company-distractor
+adv-009,Who is the chief executive of Vivid Games?,"Maya Chen is the chief executive of Vivid Games. Daniel Ross is the chief financial officer, and Lena Ortiz leads product strategy.",Maya Chen,role-confusion
+adv-010,Who leads product strategy at CloudNest?,"Amir Haddad leads product strategy at CloudNest. Sofia Grant is the chief executive, and Mark Ellis manages finance.",Amir Haddad,role-confusion
+adv-011,Who is the chief technology officer of AutoPilotX?,"Nora Patel is the chief technology officer of AutoPilotX. Jason Lee is the chief executive, and Omar White leads marketing.",Nora Patel,role-confusion
+adv-012,Who manages finance at StreamBox?,"Hannah Brooks manages finance at StreamBox. Leo Carter is the product lead, and Priya Shah is the chief executive.",Hannah Brooks,role-confusion
+adv-013,Who is the head of design at PixelDesk?,"Evan Miller is the head of design at PixelDesk. Clara Young is the chief executive, and Diego Cruz manages engineering.",Evan Miller,role-confusion
+adv-014,Who leads engineering at HealthAI?,"Sara Ahmed leads engineering at HealthAI. Tom Green is the chief executive, and Lina Park runs customer operations.",Sara Ahmed,role-confusion
+adv-015,Who is the marketing lead at MusicLoop?,"Yara Nasser is the marketing lead at MusicLoop. Karim Saleh is the chief technology officer, and Emma Reed manages partnerships.",Yara Nasser,role-confusion
+adv-016,Who manages partnerships at TravelBase?,"Noah Wright manages partnerships at TravelBase. Olivia Stone leads design, and Adam King is the chief executive.",Noah Wright,role-confusion
+adv-017,When did BrightPhone release its foldable device?,"BrightPhone previewed its foldable device in March, but the company released it in June. Reviewers tested the device in July after the public launch.",June,date-distractor
+adv-018,When did SolarNet start its pilot program?,"SolarNet announced the pilot program in April and started it in September. The company plans to expand the program in December.",September,date-distractor
+adv-019,When did GameCloud close the beta?,"GameCloud opened the beta in January and closed it in May. A wider release was scheduled for August.",May,date-distractor
+adv-020,When did FinTrack publish the security report?,"FinTrack drafted the security report in February, but it published the report in October. The board reviewed the report in November.",October,date-distractor
+adv-021,When did EduVR launch the classroom platform?,"EduVR tested the classroom platform in spring and launched it in August. Schools began using the platform in September.",August,date-distractor
+adv-022,When did MedLink receive approval?,"MedLink submitted its application in May and received approval in December. The product rollout started the following January.",December,date-distractor
+adv-023,When did CityRide announce its pricing change?,"CityRide discussed a pricing change in July and announced it in November. The new prices became active in January.",November,date-distractor
+adv-024,When did ShopLens begin the trial?,"ShopLens planned the trial in March and began it in June. The company ended the trial in September.",June,date-distractor
+adv-025,Which product did Orion Labs launch?,"Orion Labs launched Nova Lens at the conference. The product helps users edit photos with AI suggestions.",Nova Lens,control-easy
+adv-026,Who is the chief executive of Vivid Games?,"Maya Chen is the chief executive of Vivid Games. The company develops mobile games for international markets.",Maya Chen,control-easy
+adv-027,When did EduVR launch the classroom platform?,"EduVR launched the classroom platform in August. Teachers used it later during the fall semester.",August,control-easy
+adv-028,Which product did NoteBeam create?,"NoteBeam created the smart notebook for students and researchers. The notebook can organize handwritten notes using AI.",smart notebook,control-easy
+adv-029,Who is the chief technology officer of AutoPilotX?,"Nora Patel is the chief technology officer of AutoPilotX. She works on autonomous driving software.",Nora Patel,control-easy
+adv-030,When did GameCloud close the beta?,"GameCloud closed the beta in May. The company later prepared a wider release for players.",May,control-easy
