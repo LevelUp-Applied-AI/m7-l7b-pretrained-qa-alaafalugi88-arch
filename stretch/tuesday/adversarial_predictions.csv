@@ -1,0 +1,31 @@
+qid,question,context_excerpt,gold_answer,predicted_answer,em,f1,pattern_tag
+adv-001,Which company launched Nova Lens?,Nova Lens was launched by Orion Labs after a private beta. PixelWorks also annou,Orion Labs,Orion Labs,1,1.0,company-distractor
+adv-002,Which company announced the gaming headset?,The gaming headset was announced by EchoPlay at its annual hardware event. Sound,EchoPlay,EchoPlay,1,1.0,company-distractor
+adv-003,Which company acquired MapStream?,MapStream was acquired by Northstar AI in a deal focused on navigation data. Blu,Northstar AI,Northstar AI,1,1.0,company-distractor
+adv-004,Which company built the new video editor?,The new video editor was built by FrameFlow for mobile creators. ClipForge promo,FrameFlow,FrameFlow,1,1.0,company-distractor
+adv-005,Which company released the home robot?,The home robot was released by HomeSphere after two years of testing. RoboNest s,HomeSphere,HomeSphere,1,1.0,company-distractor
+adv-006,Which company partnered with MetroCloud?,MetroCloud partnered with SecureStack to improve enterprise backup tools. DataBr,SecureStack,SecureStack,1,1.0,company-distractor
+adv-007,Which company introduced the translation app?,The translation app was introduced by LinguaWave during its developer showcase. ,LinguaWave,LinguaWave,1,1.0,company-distractor
+adv-008,Which company created the smart notebook?,The smart notebook was created by NoteBeam for students and researchers. PaperSy,NoteBeam,NoteBeam,1,1.0,company-distractor
+adv-009,Who is the chief executive of Vivid Games?,Maya Chen is the chief executive of Vivid Games. Daniel Ross is the chief financ,Maya Chen,Maya Chen,1,1.0,role-confusion
+adv-010,Who leads product strategy at CloudNest?,Amir Haddad leads product strategy at CloudNest. Sofia Grant is the chief execut,Amir Haddad,Amir Haddad,1,1.0,role-confusion
+adv-011,Who is the chief technology officer of AutoPilotX?,Nora Patel is the chief technology officer of AutoPilotX. Jason Lee is the chief,Nora Patel,Nora Patel,1,1.0,role-confusion
+adv-012,Who manages finance at StreamBox?,"Hannah Brooks manages finance at StreamBox. Leo Carter is the product lead, and ",Hannah Brooks,Hannah Brooks,1,1.0,role-confusion
+adv-013,Who is the head of design at PixelDesk?,Evan Miller is the head of design at PixelDesk. Clara Young is the chief executi,Evan Miller,Evan Miller,1,1.0,role-confusion
+adv-014,Who leads engineering at HealthAI?,"Sara Ahmed leads engineering at HealthAI. Tom Green is the chief executive, and ",Sara Ahmed,Sara Ahmed,1,1.0,role-confusion
+adv-015,Who is the marketing lead at MusicLoop?,Yara Nasser is the marketing lead at MusicLoop. Karim Saleh is the chief technol,Yara Nasser,Yara Nasser,1,1.0,role-confusion
+adv-016,Who manages partnerships at TravelBase?,"Noah Wright manages partnerships at TravelBase. Olivia Stone leads design, and A",Noah Wright,Noah Wright,1,1.0,role-confusion
+adv-017,When did BrightPhone release its foldable device?,"BrightPhone previewed its foldable device in March, but the company released it ",June,June,1,1.0,date-distractor
+adv-018,When did SolarNet start its pilot program?,SolarNet announced the pilot program in April and started it in September. The c,September,September,1,1.0,date-distractor
+adv-019,When did GameCloud close the beta?,GameCloud opened the beta in January and closed it in May. A wider release was s,May,May,1,1.0,date-distractor
+adv-020,When did FinTrack publish the security report?,"FinTrack drafted the security report in February, but it published the report in",October,October,1,1.0,date-distractor
+adv-021,When did EduVR launch the classroom platform?,EduVR tested the classroom platform in spring and launched it in August. Schools,August,August,1,1.0,date-distractor
+adv-022,When did MedLink receive approval?,MedLink submitted its application in May and received approval in December. The ,December,December,1,1.0,date-distractor
+adv-023,When did CityRide announce its pricing change?,CityRide discussed a pricing change in July and announced it in November. The ne,November,November,1,1.0,date-distractor
+adv-024,When did ShopLens begin the trial?,ShopLens planned the trial in March and began it in June. The company ended the ,June,June,1,1.0,date-distractor
+adv-025,Which product did Orion Labs launch?,Orion Labs launched Nova Lens at the conference. The product helps users edit ph,Nova Lens,Nova Lens,1,1.0,control-easy
+adv-026,Who is the chief executive of Vivid Games?,Maya Chen is the chief executive of Vivid Games. The company develops mobile gam,Maya Chen,Maya Chen,1,1.0,control-easy
+adv-027,When did EduVR launch the classroom platform?,EduVR launched the classroom platform in August. Teachers used it later during t,August,August,1,1.0,control-easy
+adv-028,Which product did NoteBeam create?,NoteBeam created the smart notebook for students and researchers. The notebook c,smart notebook,smart notebook,1,1.0,control-easy
+adv-029,Who is the chief technology officer of AutoPilotX?,Nora Patel is the chief technology officer of AutoPilotX. She works on autonomou,Nora Patel,Nora Patel,1,1.0,control-easy
+adv-030,When did GameCloud close the beta?,GameCloud closed the beta in May. The company later prepared a wider release for,May,May,1,1.0,control-easy
