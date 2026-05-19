@@ -1,0 +1,31 @@
+qid,question,context_excerpt,gold_answer,predicted_answer,em,f1,pattern_tag
+ADV_001,Who announced the new phone?,During the technology event Apple invited Samsung and Google executives to obser,Apple,Apple,1,1.0,same-type-distractor
+ADV_002,Which company released the gaming laptop?,Dell compared its new device with models from Asus and Lenovo. Dell released the,Dell,Dell,1,1.0,same-type-distractor
+ADV_003,Who directed the documentary?,The article mentioned Christopher Nolan and Ava DuVernay as famous filmmakers. A,Ava DuVernay,Ava DuVernay,1,1.0,same-type-distractor
+ADV_004,Which city hosted the music festival?,The tour visited Paris and Berlin before moving to Spain. Barcelona hosted the m,Barcelona,Barcelona,1,1.0,same-type-distractor
+ADV_005,Who won the acting award?,Several nominees included Emma Stone and Zendaya and Florence Pugh. Zendaya won ,Zendaya,Emma Stone and Zendaya,0,0.4,same-type-distractor
+ADV_006,Which platform streamed the concert?,The concert was promoted on TikTok and Instagram. YouTube streamed the concert l,YouTube,YouTube,1,1.0,same-type-distractor
+ADV_007,Who founded the startup?,The report discussed investors from Microsoft and Amazon. Lina Haddad founded th,Lina Haddad,Lina Haddad,1,1.0,same-type-distractor
+ADV_008,Which company bought the app?,The app had earlier partnerships with Meta and Snap. Google bought the app for i,Google,Google,1,1.0,same-type-distractor
+ADV_009,Who wrote the review?,The magazine interviewed Mark Ellis and Dana White. Dana White wrote the review ,Dana White,Dana White,1,1.0,same-type-distractor
+ADV_010,Which country banned the game?,Officials in Canada and Australia discussed online safety. Australia banned the ,Australia,Australia,1,1.0,same-type-distractor
+ADV_011,Who apologized to the fans?,The article quoted the producer and the lead actor. The lead actor apologized to,the lead actor,The lead actor,1,1.0,role-distractor
+ADV_012,Who approved the security update?,The engineer tested the patch and the manager reviewed the report. The manager a,the manager,The manager,1,1.0,role-distractor
+ADV_013,Who leaked the album title?,The singer denied the rumor but the producer posted a photo. The producer leaked,the producer,The producer,1,1.0,role-distractor
+ADV_014,Who canceled the interview?,The host prepared questions and the actor arrived late. The actor canceled the i,the actor,The actor,1,1.0,role-distractor
+ADV_015,Who fixed the server issue?,The designer reported the outage to the support team. The engineer fixed the ser,The engineer,The engineer,1,1.0,role-distractor
+ADV_016,Who criticized the new policy?,The CEO praised the change during the meeting. The employee criticized the new p,The employee,The employee,1,1.0,role-distractor
+ADV_017,Who selected the final soundtrack?,The director approved the trailer and the composer revised the music. The compos,the composer,The composer,1,1.0,role-distractor
+ADV_018,Who rejected the contract offer?,The agent negotiated the price with the studio. The actor rejected the contract ,The actor,The actor,1,1.0,role-distractor
+ADV_019,What year did the console launch?,The company announced the console in 2018 and redesigned it in 2020. The console,2019,2019,1,1.0,numeric-distractor
+ADV_020,How many users joined the beta?,The app had 5000 users in January and 12000 users in March. 8000 users joined th,8000,8000,1,1.0,numeric-distractor
+ADV_021,What price did the headset cost?,The headset was compared with a 299 dollar speaker and a 499 dollar tablet. The ,399 dollars,399 dollars,1,1.0,numeric-distractor
+ADV_022,How old was the director?,The article said the actor was 41 and the producer was 52. The director was 47 d,47,47,1,1.0,numeric-distractor
+ADV_023,How many episodes were released?,The first season had 8 episodes and the second season had 10. The studio release,6,6,1,1.0,numeric-distractor
+ADV_024,What date did the service start?,The company tested the service on May 3 and promoted it on May 10. The service s,May 7,May 7,1,1.0,numeric-distractor
+ADV_025,Who announced the update?,Microsoft announced the update during its developer conference.,Microsoft,Microsoft,1,1.0,control-easy
+ADV_026,Which city hosted the award show?,London hosted the award show on Friday night.,London,London,1,1.0,control-easy
+ADV_027,Who wrote the song?,Taylor Swift wrote the song for the soundtrack.,Taylor Swift,Taylor Swift,1,1.0,control-easy
+ADV_028,What year did the app launch?,The app launched in 2021 after two years of testing.,2021,2021,1,1.0,control-easy
+ADV_029,Which platform released the trailer?,Netflix released the trailer for the new series.,Netflix,Netflix,1,1.0,control-easy
+ADV_030,Who fixed the bug?,The engineer fixed the bug before the product demo.,The engineer,The engineer,1,1.0,control-easy

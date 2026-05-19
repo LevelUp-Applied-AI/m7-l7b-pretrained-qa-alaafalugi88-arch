@@ -1,0 +1,28 @@
+{
+  "em": 0.9666666666666667,
+  "f1": 0.98,
+  "n": 30,
+  "per_pattern": {
+    "control-easy": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 6
+    },
+    "numeric-distractor": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 6
+    },
+    "role-distractor": {
+      "em": 1.0,
+      "f1": 1.0,
+      "n": 8
+    },
+    "same-type-distractor": {
+      "em": 0.9,
+      "f1": 0.9400000000000001,
+      "n": 10
+    }
+  },
+  "model": "distilbert-base-cased-distilled-squad"
+}

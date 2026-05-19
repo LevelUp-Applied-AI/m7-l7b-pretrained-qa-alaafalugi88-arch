@@ -1,4 +1,31 @@
 qid,question,context,gold_answer,pattern_tag
-EX_01,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT_THAT_CONTAINS_THE_GOLD_ANSWER_AS_A_LITERAL_SUBSTRING,REPLACE_WITH_GOLD,your-pattern-tag
-EX_02,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_YOUR_CONTEXT,REPLACE_WITH_GOLD,your-pattern-tag
-EX_03,REPLACE_WITH_A_CONTROL_QUESTION_THAT_THE_MODEL_SHOULD_GET_RIGHT,REPLACE_WITH_AN_EASY_VERSION_OF_THE_PATTERN,REPLACE_WITH_GOLD,control
+ADV_001,Who announced the new phone?,During the technology event Apple invited Samsung and Google executives to observe the keynote. Apple announced the new phone near the end of the presentation.,Apple,same-type-distractor
+ADV_002,Which company released the gaming laptop?,Dell compared its new device with models from Asus and Lenovo. Dell released the gaming laptop during the hardware showcase.,Dell,same-type-distractor
+ADV_003,Who directed the documentary?,The article mentioned Christopher Nolan and Ava DuVernay as famous filmmakers. Ava DuVernay directed the documentary about community education.,Ava DuVernay,same-type-distractor
+ADV_004,Which city hosted the music festival?,The tour visited Paris and Berlin before moving to Spain. Barcelona hosted the music festival on Saturday night.,Barcelona,same-type-distractor
+ADV_005,Who won the acting award?,Several nominees included Emma Stone and Zendaya and Florence Pugh. Zendaya won the acting award after the final vote.,Zendaya,same-type-distractor
+ADV_006,Which platform streamed the concert?,The concert was promoted on TikTok and Instagram. YouTube streamed the concert live for global viewers.,YouTube,same-type-distractor
+ADV_007,Who founded the startup?,The report discussed investors from Microsoft and Amazon. Lina Haddad founded the startup after leaving university.,Lina Haddad,same-type-distractor
+ADV_008,Which company bought the app?,The app had earlier partnerships with Meta and Snap. Google bought the app for its mobile search team.,Google,same-type-distractor
+ADV_009,Who wrote the review?,The magazine interviewed Mark Ellis and Dana White. Dana White wrote the review after watching the film premiere.,Dana White,same-type-distractor
+ADV_010,Which country banned the game?,Officials in Canada and Australia discussed online safety. Australia banned the game after complaints from parents.,Australia,same-type-distractor
+ADV_011,Who apologized to the fans?,The article quoted the producer and the lead actor. The lead actor apologized to the fans after the delayed release.,the lead actor,role-distractor
+ADV_012,Who approved the security update?,The engineer tested the patch and the manager reviewed the report. The manager approved the security update before launch.,the manager,role-distractor
+ADV_013,Who leaked the album title?,The singer denied the rumor but the producer posted a photo. The producer leaked the album title on social media.,the producer,role-distractor
+ADV_014,Who canceled the interview?,The host prepared questions and the actor arrived late. The actor canceled the interview because of a scheduling conflict.,the actor,role-distractor
+ADV_015,Who fixed the server issue?,The designer reported the outage to the support team. The engineer fixed the server issue after checking the logs.,The engineer,role-distractor
+ADV_016,Who criticized the new policy?,The CEO praised the change during the meeting. The employee criticized the new policy in an internal memo.,The employee,role-distractor
+ADV_017,Who selected the final soundtrack?,The director approved the trailer and the composer revised the music. The composer selected the final soundtrack for the film.,the composer,role-distractor
+ADV_018,Who rejected the contract offer?,The agent negotiated the price with the studio. The actor rejected the contract offer because the schedule was too long.,The actor,role-distractor
+ADV_019,What year did the console launch?,The company announced the console in 2018 and redesigned it in 2020. The console launch happened in 2019.,2019,numeric-distractor
+ADV_020,How many users joined the beta?,The app had 5000 users in January and 12000 users in March. 8000 users joined the beta during February.,8000,numeric-distractor
+ADV_021,What price did the headset cost?,The headset was compared with a 299 dollar speaker and a 499 dollar tablet. The headset cost 399 dollars at launch.,399 dollars,numeric-distractor
+ADV_022,How old was the director?,The article said the actor was 41 and the producer was 52. The director was 47 during the film release.,47,numeric-distractor
+ADV_023,How many episodes were released?,The first season had 8 episodes and the second season had 10. The studio released 6 episodes in the new mini-series.,6,numeric-distractor
+ADV_024,What date did the service start?,The company tested the service on May 3 and promoted it on May 10. The service started on May 7 for early users.,May 7,numeric-distractor
+ADV_025,Who announced the update?,Microsoft announced the update during its developer conference.,Microsoft,control-easy
+ADV_026,Which city hosted the award show?,London hosted the award show on Friday night.,London,control-easy
+ADV_027,Who wrote the song?,Taylor Swift wrote the song for the soundtrack.,Taylor Swift,control-easy
+ADV_028,What year did the app launch?,The app launched in 2021 after two years of testing.,2021,control-easy
+ADV_029,Which platform released the trailer?,Netflix released the trailer for the new series.,Netflix,control-easy
+ADV_030,Who fixed the bug?,The engineer fixed the bug before the product demo.,The engineer,control-easy

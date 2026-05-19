@@ -8,8 +8,10 @@ import json
 import os
 import re
 import string
+from collections import Counter
 
 import pandas as pd
+from transformers import pipeline
 
 
 # -- Helpers (provided — do NOT modify) --------------------------------------
@@ -54,15 +56,24 @@ def load_examples(data_path: str) -> pd.DataFrame:
 
 def normalize_answer(s: str) -> str:
     """SQuAD-style normalization (see drill / reading)."""
-    # TODO: apply the four-step SQuAD normalization (lowercase, strip articles, strip punctuation, collapse whitespace);
-    #       remember the article strip needs word-boundary regex
-    raise NotImplementedError("normalize_answer not implemented")
+    def lower(text: str) -> str:
+        return text.lower()
+
+    def remove_punc(text: str) -> str:
+        return "".join(ch for ch in text if ch not in string.punctuation)
+
+    def remove_articles(text: str) -> str:
+        return re.sub(r"\b(a|an|the)\b", " ", text)
+
+    def white_space_fix(text: str) -> str:
+        return " ".join(text.split())
+
+    return white_space_fix(remove_articles(remove_punc(lower(str(s)))))
 
 
 def exact_match(pred: str, gold: str) -> int:
     """Return 1 if normalized prediction equals normalized gold."""
-    # TODO: compare normalized values, return int
-    raise NotImplementedError("exact_match not implemented")
+    return int(normalize_answer(pred) == normalize_answer(gold))
 
 
 def token_f1(pred: str, gold: str) -> float:
@@ -74,16 +85,32 @@ def token_f1(pred: str, gold: str) -> float:
       - one empty -> 0.0
     Returns float in [0.0, 1.0]; never NaN.
     """
-    # TODO: normalize, split, handle empty, compute multiset overlap, return F1
-    raise NotImplementedError("token_f1 not implemented")
+    pred_tokens = normalize_answer(pred).split()
+    gold_tokens = normalize_answer(gold).split()
+
+    if len(pred_tokens) == 0 and len(gold_tokens) == 0:
+        return 1.0
+
+    if len(pred_tokens) == 0 or len(gold_tokens) == 0:
+        return 0.0
+
+    common = Counter(pred_tokens) & Counter(gold_tokens)
+    num_same = sum(common.values())
+
+    if num_same == 0:
+        return 0.0
+
+    precision = num_same / len(pred_tokens)
+    recall = num_same / len(gold_tokens)
+
+    return 2 * precision * recall / (precision + recall)
 
 
 # -- Task 2: Build the QA pipeline -------------------------------------------
 
 def build_qa_pipeline(model_name: str):
     """Construct a Hugging Face question-answering pipeline."""
-    # TODO: build a question-answering pipeline using the given model name (same as the drill)
-    raise NotImplementedError("build_qa_pipeline not implemented")
+    return pipeline("question-answering", model=model_name)
 
 
 # -- Task 3: Predict one answer ---------------------------------------------
@@ -94,8 +121,8 @@ def predict_one(qa, question: str, context: str) -> str:
 
     Returns the answer STRING only (not the full pipeline output dict).
     """
-    # TODO: invoke the pipeline on the (question, context) pair and return only the predicted answer string
-    raise NotImplementedError("predict_one not implemented")
+    result = qa(question=question, context=context)
+    return str(result.get("answer", ""))
 
 
 # -- Task 4: Evaluate over the dataset ---------------------------------------
@@ -116,9 +143,42 @@ def evaluate_qa(qa, examples: pd.DataFrame) -> dict:
         }
     context_excerpt is the first 80 chars of the context (CSV-friendly).
     """
-    # TODO: iterate over examples, call predict_one, compute em + f1
-    # TODO: build predictions list, aggregate em/f1, return
-    raise NotImplementedError("evaluate_qa not implemented")
+    predictions = []
+
+    for _, row in examples.iterrows():
+        qid = str(row["qid"])
+        question = str(row["question"])
+        context = str(row["context"])
+        gold_answer = str(row["gold_answer"])
+
+        predicted_answer = predict_one(qa, question, context)
+
+        em = exact_match(predicted_answer, gold_answer)
+        f1 = token_f1(predicted_answer, gold_answer)
+
+        predictions.append(
+            {
+                "qid": qid,
+                "question": question,
+                "context_excerpt": context[:80],
+                "gold_answer": gold_answer,
+                "predicted_answer": predicted_answer,
+                "em": em,
+                "f1": f1,
+            }
+        )
+
+    n = len(predictions)
+
+    mean_em = sum(item["em"] for item in predictions) / n if n else 0.0
+    mean_f1 = sum(item["f1"] for item in predictions) / n if n else 0.0
+
+    return {
+        "em": mean_em,
+        "f1": mean_f1,
+        "n": n,
+        "predictions": predictions,
+    }
 
 
 # -- Task 5: Orchestrate -----------------------------------------------------
